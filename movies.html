@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Guide - Movies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="nav">
+        <h1>Movie Guide</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="movies.html" class="active">Movies</a>
+            <a href="about.html">About</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="filter-section">
+        <input type="text" id="searchInput" placeholder="Search movies...">
+        <select id="genreSelect">
+            <option value="All">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Romance">Romance</option>
+            <option value="Drama">Drama</option>
+        </select>
+    </section>
+
+    <section class="movie-grid" id="movieGrid">
+        <!-- Movies will be rendered by JS -->
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Movie Guide | Portfolio Project</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+renderMovieList();
+</script>
+</body>
+</html>
